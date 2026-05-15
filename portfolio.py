@@ -12,10 +12,10 @@ warnings.filterwarnings("ignore")
 
 # ── 1. ASSETS & CONSTANTS ──────────────────────────────────────────────────────
 TECH   = ["NVDA", "AVGO", "PLTR", "NOW", "AMD"]
-ENERGY = ["CEG", "GEV", "VST", "ETN", "CAT"]
+ENERGY = ["CEG", "PWR", "VST", "ETN", "CAT"]
 ALL    = TECH + ENERGY
 
-START_DATE           = "2024-04-10"   # GEV 상장일 기준
+START_DATE           = "2022-01-01"   # PWR 교체 → 2022부터 확장
 END_DATE             = "2025-12-31"
 VOLATILITY_THRESHOLD = 0.50           # AI주 구조적 고변동성 반영
 MAX_WEIGHT           = 0.15
